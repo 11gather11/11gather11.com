@@ -32,7 +32,7 @@
 		"@types/node": "^24.13.4",
 		"@types/react": "^19.3.0",
 		"@types/react-dom": "^19.3.0",
-		"budoux": "^0.9.1",
+		"budoux": "^0.10.0",
 		"geist": "^1.7.2",
 		"tailwindcss": "^4.3.3",
 		"vite-plus": "0.3.2"
